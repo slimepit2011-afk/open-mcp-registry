@@ -25,6 +25,7 @@ This repository serves as an open, machine-readable JSON index (`registry.json`)
 | **SQLite Inspector** | Database | stdio | [modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers) |
 | **Context Memory Graph** | Persistent State | stdio | [modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers) |
 | **Secure Filesystem** | System Tools | stdio | [modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers) |
+| **Lead Scorer MCP** | Productivity | Streamable HTTP (OAuth) | [nymphar-ai/lead-scorer-plugin](https://github.com/nymphar-ai/lead-scorer-plugin) |
 
 ---
 
