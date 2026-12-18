@@ -43,5 +43,16 @@
     "repository": "https://github.com/modelcontextprotocol/servers",
     "protocol": "stdio",
     "verified": true
+  },
+  {
+    "id": "lead-scorer",
+    "name": "Lead Scorer MCP",
+    "category": "productivity",
+    "description": "Use an AI agent to monitor market conversations, schedule approved LinkedIn content, qualify prospects by offer, and track opportunities.",
+    "repository": "https://github.com/nymphar-ai/lead-scorer-plugin",
+    "protocol": "streamable-http",
+    "url": "https://mcp.lead-scorer.com/mcp",
+    "authentication": "oauth",
+    "verified": false
   }
 ]
