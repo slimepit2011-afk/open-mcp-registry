@@ -43,5 +43,13 @@
     "repository": "https://github.com/modelcontextprotocol/servers",
     "protocol": "stdio",
     "verified": true
+  },
+  {
+    "id": "altworthy",
+    "name": "Altworthy",
+    "category": "web",
+    "description": "Find alternatives to Big Tech apps and compare their owners, prices and licenses with dated sources.",
+    "repository": "https://github.com/robertkeus/altworthy-mcp",
+    "protocol": "streamable-http"
   }
 ]
